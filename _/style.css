@@ -21,7 +21,7 @@
     --c-outline: light-dark(#f5c870, #f9e2af);
     --c-accent: light-dark(#44303d, #f5d8a0);
     --c-text: light-dark(#111, #eeD9D9);
-    --c-text-muted: light-dark(#333, #cca5a5);
+    --c-text-muted: light-dark(#222, #cca5a5);
     --bg-0: light-dark(#FFF, #111);
     --bg-1: light-dark(#FFE6FE, #130F12);
     /* Evaluates to 1.125rem for a 960px wide container, and 1rem for 360px */
@@ -232,6 +232,7 @@
 
 
     &>* {
+      color: var(--c-text-muted);
       flex: 0;
       display: flex;
       flex-direction: column;
