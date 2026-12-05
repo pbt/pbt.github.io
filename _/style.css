@@ -410,14 +410,4 @@
   a:has(img):hover {
     box-shadow: 0 0 0 0.1rem var(--c-outline);
   }
-
-  footer {
-    image-rendering: pixelated;
-    background-blend-mode: normal;
-    background-size: 40dvh;
-    background-position: center bottom;
-    background-repeat: no-repeat;
-    mix-blend-mode: screen;
-    min-height: 80dvh;
-  }
 }
