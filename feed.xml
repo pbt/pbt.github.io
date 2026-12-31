@@ -5,7 +5,25 @@
   <link href="https://pbt.dev/feed.xml" rel="self" />
   <link href="https://pbt.dev/" />
   <id>https://pbt.dev/feed.xml</id>
-  <updated>2024-10-05T08:30:00Z</updated>
+  <updated>2026-12-31T02:35:00Z</updated>
+  <entry>
+    <title>How to enable Automatic Timezones on NixOS if you use Niri and GNOME</title>
+    <link href="https://pbt.dev/textfiles/nixos-timezone-niri/" />
+    <id>https://pbt.dev/textfiles/nixos-timezone-niri/</id>
+    <published>2026-12-31T02:35:00Z</published>
+    <updated>2026-12-31T02:35:00Z</updated>
+    <summary>I wrote this because I spent half an hour trying to figure this out.</summary>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+        <p>
+          <a href="https://pbt.dev/textfiles/nixos-timezone-niri/">view on pbt.dev</a>
+        </p>
+      </div>
+    </content>
+    <author>
+      <name>pb</name>
+    </author>
+  </entry>
   <entry>
     <title>What the webdev culture's feeling</title>
     <link href="https://pbt.dev/textfiles/culture/" />
