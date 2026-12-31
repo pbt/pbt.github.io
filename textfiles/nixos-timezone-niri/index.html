@@ -54,8 +54,8 @@
     <h2 id="why-though">Why though</h2>
     <p>I have used <a href="https://github.com/niri-wm/niri">Niri</a> for
       the past six months and I love it. I strongly recommend trying it,
-      especially if you already roll your own Wayland desktop environment.
-      Unfortunately, the state of Wayland as it is, I want to have a backup
+      especially if you already roll your own Linux desktop environment.
+      Unfortunately, with the state of Linux desktop as it is, I want to have a backup
       GNOME session. Niri also doesn’t support HDR, so in theory I would want
       GNOME around if I ever really needed it.</p>
     <p>For context, Niri is a <em>window compositor</em> around which you can build a <em>desktop
@@ -63,8 +63,13 @@
       window management as well as other tasks to comfortably operate a desktop computer: A taskbar, notifications,
       screensavers and device auto-sleep, among other things.
       GNOME (or more accurately, GNOME Shell) is a mainstream desktop environment for Linux that provides all of these
-      functions for you. It also sets the time zone automatically. Since I use Niri, which only handles window
-      management, I rely on other pieces of software to add back this functionality
+      functions for you. It also sets the time zone automatically. I use Niri, which only does window
+      management. I like Niri because it offers a unique approach to window management, where your windows are laid out
+      for you horizontally across a virtual surface, like frames of film on a film strip. To switch windows, you swipe
+      using your trackpad or mouse
+      to drag the entire <em>surface</em>, not each window. But since Niri only handles window management, I rely on
+      other
+      pieces of software to add back this functionality
       that GNOME Shell offered out of the box.
     <p>NixOS provides a degree of control that other distributions do not, but this comes with tradeoffs: it also does
       not assume anything about
@@ -145,9 +150,13 @@
       on behalf of the config schema, but differs from the default module
       override behavior.
     </p>
-    <p>I also could have just used PaperWM and stuck with GNOME.
+    <p>I also could have just stuck with GNOME.
 
     <h2>Acknowledgements</h2>
     <p>Thanks to
       this <a href="https://github.com/NixOS/nixpkgs/issues/478774">NixOS
         forum thread</a> for helping me figure it out.</p>
+
+    <h2>Changelog</h2>
+    On December 31, I greatly expanded this article to add more context, and updated the language so that it is
+    friendlier to lay audiences.
