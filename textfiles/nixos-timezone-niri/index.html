@@ -58,6 +58,10 @@
       Unfortunately, the state of Wayland as it is, I want to have a backup
       GNOME session. Niri also doesn’t support HDR, so in theory I would want
       GNOME around if I ever really needed it.</p>
+    <p>As for NixOS, I am not really so sure. For those unfamiliar, an important thing to point out is that NixOS is
+      <em>declarative</em>: you manage your operating system configuration from code written in the Nix language, which
+      NixOS uses to configure your system packages and settings for you. It is a bit more complicated than this, but
+      this should be sufficient context.</p>
     <h2 id="line-by-line-explanation">Line-by-line explanation</h2>
     <h4 id="services.automatic-timezoned.enable-true"><code>services.automatic-timezoned.enable = true;</code></h4>
     <p>This enables <a href="https://github.com/maxbrunet/automatic-timezoned"><code>automatic-timezoned</code></a>
@@ -70,9 +74,11 @@
     <p>Here’s where it gets tricky: The docs say that the <a
         href="https://github.com/NixOS/nixpkgs/blob/901c54c08bdc20e00c2b3c73716b97497b1b3c74/nixos/modules/services/desktops/geoclue2.nix#L94-L101">GeoClue
         demo agent is overwritten</a> by desktop environments that provide their
-      own GeoClue agent. Because, in this situation, since I have both a GNOME
-      <em>and</em> a Niri session, GNOME’s settings override this because it
-      provides its own GeoClue agent. GeoClue is, after all, a GNOME
+      own GeoClue agent. Indeed, in this situation, since I have both a GNOME
+      <em>and</em> a Niri session and both are managed declaratively by NixOS, <a
+        href="https://github.com/NixOS/nixpkgs/blob/4acbfe3a56c932a702fdf17276f3279a681faa42/nixos/modules/services/desktop-managers/gnome.nix#L421">GNOME’s
+        settings override this because it
+        provides its own GeoClue agent</a>. GeoClue is, after all, a GNOME
       project.
     </p>
     <p>Problem is, when I am on my Niri session I don’t have GNOME enabled,
