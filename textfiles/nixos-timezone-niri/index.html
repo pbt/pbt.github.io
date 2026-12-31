@@ -76,7 +76,7 @@
       project.
     </p>
     <p>Problem is, when I am on my Niri session I don’t have GNOME enabled,
-      so the GeoClue agent never runs. Overriding this setting ensures the
+      so the GeoClue agent never runs. Overriding this setting ensures a GeoClue
       agent always runs.
 
     <h4>
@@ -86,7 +86,8 @@
     <p>This is actually optional, at least <a
         href="https://github.com/NixOS/nixpkgs/commit/e51ab12e173e3699bb5c0fbe9985e5231d6729a4">starting
         starting from NixOS 25.05</a>. Before, the default
-      setting pointed to Mozilla’s discontinued geolocation service.</p>
+      setting pointed to Mozilla’s discontinued geolocation service. <a href="https://beacondb.net/">BeaconDB</a>
+      is a public-domain, privacy-preserving service compatible with Mozilla's old API.</p>
     <p>The comments suggest that Google’s <a
         href="https://developers.google.com/maps/documentation/geolocation/overview">Geolocation
         API</a> is compatible with GeoClue, so you could use that also, if you
@@ -100,7 +101,7 @@
       on behalf of the config schema, but differs from the default module
       override behavior.
     </p>
-    <p>I also could have just used PaperWM.
+    <p>I also could have just used PaperWM and stuck with GNOME.
 
     <h2>Acknowledgements</h2>
     <p>Thanks to
