@@ -58,15 +58,24 @@
       Unfortunately, the state of Wayland as it is, I want to have a backup
       GNOME session. Niri also doesn’t support HDR, so in theory I would want
       GNOME around if I ever really needed it.</p>
-    <p>As for NixOS, I am not really so sure. For those unfamiliar, an important thing to point out is that NixOS is
+    <p>For context, Niri is a <em>window compositor</em> around which you can build a <em>desktop
+        environment</em>&mdash;software that encompasses
+      window management as well as other tasks to comfortably operate a desktop computer: A taskbar, notifications,
+      screensavers and device auto-sleep, among other things.
+      GNOME (or more accurately, GNOME Shell) is a mainstream desktop environment for Linux that provides all of these
+      functions for you. It also sets the time zone automatically. Since I use Niri, which only handles window
+      management, I rely on other pieces of software to add back this functionality
+      that GNOME Shell offered out of the box.
+    <p>NixOS provides a degree of control that other distributions do not, but this comes with tradeoffs: it also does
+      not assume anything about
+      your use case. As a result, things that are simple in a more consumer-oriented operating system can be very
+      complex
+      to set up: automatic updates, for one, and&mdash;yes, automatic timezone switching.</p>
+    <p>I am not really so sure why I use NixOS. For those unfamiliar, an important thing to point out is that NixOS is
       <em>declarative</em>: you manage your operating system configuration from code written in the Nix language, which
       NixOS uses to configure your system packages and settings for you. It is a bit more complicated than this, but
       this should be sufficient context.
     </p>
-    <p>NixOS provides a degree of control that other distributions do not, but it also does not assume anything about
-      your use case. As a result, things that are simple in a more consumer-oriented operating system can be very
-      complex
-      to set up: automatic updates, for one, and indeed, automatic timezone switching.</p>
     <h2 id="line-by-line-explanation">Line-by-line explanation</h2>
     <h4 id="services.automatic-timezoned.enable-true"><code>services.automatic-timezoned.enable = true;</code></h4>
     <p>This enables <a href="https://github.com/maxbrunet/automatic-timezoned"><code>automatic-timezoned</code></a>
